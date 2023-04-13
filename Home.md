@@ -1,1 +1,11 @@
-Welcome to the a11y-theme-builder wiki!
+# A11y Theme Builder Wiki
+
+Welcome to our project Wiki! 
+
+## Getting Started
+Upon joining the team, a member should visit the [[Onboarding Resources]] page. 
+
+
+
+
+
