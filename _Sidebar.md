@@ -5,6 +5,8 @@
 * General Education
   * [Markdown Tutorial][markdown-educ]
   * [GitHub Lab Basic Training][github-educ]
+* Regulation Resources
+  * [[WCAG Guideline Variables]]
 
 [home]: https://github.com/discoverfinancial/a11y-theme-builder/wiki
 [markdown-educ]: https://www.markdowntutorial.com/
