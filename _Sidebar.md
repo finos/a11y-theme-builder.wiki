@@ -4,6 +4,7 @@
   * [[Roadmap]]
   * [[Communication]]
   * [[Meeting Minutes]]
+  * [[Maintainers & Contributors]]
 * General Education
   * [Markdown Tutorial][markdown-educ]
   * [GitHub Lab Basic Training][github-educ]
