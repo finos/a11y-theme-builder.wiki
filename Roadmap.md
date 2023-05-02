@@ -1,3 +1,5 @@
+The project roadmap is defined by the following milestones.
+
 ## Milestones
 
 ### Alpha
