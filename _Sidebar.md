@@ -3,6 +3,7 @@
 * General Team Resources
   * [[Roadmap]]
   * [[Communication]]
+  * [[Meeting Minutes]]
 * General Education
   * [Markdown Tutorial][markdown-educ]
   * [GitHub Lab Basic Training][github-educ]
