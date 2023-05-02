@@ -1,0 +1,16 @@
+## Communication Channels
+
+The project will use the following communication channels for discussions.
+
+* Github Discussions
+  * Used for questions and discussions of interest to the broader community.
+  * Link: https://github.com/discoverfinancial/a11y-theme-builder/discussions
+* Slack
+  * Used for questions to project maintainers or for private chat.
+  * Link: https://a11y-l464962.slack.com
+
+## Meetings
+
+Meetings will be held twice a month to discuss project status and to triage and review issues.
+
+Schedule: TBD 
