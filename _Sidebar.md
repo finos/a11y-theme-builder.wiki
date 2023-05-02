@@ -1,7 +1,7 @@
 # A11y Theme Builder
 * [Home][home]
 * General Team Resources
-  * Coming-Soon
+  * [[Roadmap]]
 * General Education
   * [Markdown Tutorial][markdown-educ]
   * [GitHub Lab Basic Training][github-educ]
