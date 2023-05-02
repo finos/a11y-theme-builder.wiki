@@ -1,4 +1,3 @@
-# A11y Theme Builder Wiki
 
 Welcome to the Theme Builder project Wiki! 
 
