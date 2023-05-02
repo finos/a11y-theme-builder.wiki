@@ -1,0 +1,28 @@
+## Milestones
+
+### Alpha
+
+Due Date: 4/21/2023
+
+Description:
+* Initial realization of the Theme Builder SDK and application
+* Complete MVP needed for hackathon
+
+### Finos GAAD Hackathon
+
+Due Date: 5/18/2023
+
+Description:
+* Address issues found during hackathon
+* Continue adding functionality that was not needed for hackathon
+
+### Acacia
+
+Due Date: 6/30/2023
+
+Description:
+* Address issues found during hackathon
+* Assess and incorporate ideas as appropriate from hackathon
+* Implement preview content
+* Implement accessibility overlays
+* Add design system import from files
