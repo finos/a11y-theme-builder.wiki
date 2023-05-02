@@ -6,19 +6,19 @@ The success of this project is the direct result of contributions across two (2)
 
 ## Maintainers
 
-| Individual | TB | SDK |
-| --- | --- | --- | 
-| [brycecurtis](https://github.com/brycecurtis) | Maintainer | Maintainer |
-| [smithbk](https://github.com/smithbk) | Maintainer | Maintainer |
-| [evangk6](https://github.com/evangk6) | Maintainer | Maintainer |
-| [aaronreed708](https://github.com/aaronreed708) | Maintainer | Maintainer |
+| Individual | Organization | TB | SDK |
+| --- | --- | --- | --- |
+| [brycecurtis](https://github.com/brycecurtis) | Discover Financial Services | Maintainer | Maintainer |
+| [smithbk](https://github.com/smithbk) | Discover Financial Services | Maintainer | Maintainer |
+| [evangk6](https://github.com/evangk6) | Discover Financial Services | Maintainer | Maintainer |
+| [aaronreed708](https://github.com/aaronreed708) | Discover Financial Services | Maintainer | Maintainer |
  
 
 ## Contributors
 
-| Individual | TB | SDK |
-| --- | --- | --- | 
-| [andybs](https://github.com/andybs) | Contributor | Contributor |
-| [vinomaster](https://github.com/vinomaster) | Contributor | Contributor |
-| [lwnoble](https://github.com/lwnoble) | Contributor | Contributor |
+| Individual | Organization | TB | SDK |
+| --- | --- | --- | --- |
+| [andybs](https://github.com/andybs) | Discover Financial Services | Contributor | Contributor |
+| [vinomaster](https://github.com/vinomaster) | Discover Financial Services | Contributor | Contributor |
+| [lwnoble](https://github.com/lwnoble) | Discover Financial Services | Contributor | Contributor |
  
