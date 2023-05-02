@@ -28,3 +28,4 @@ Description:
 * Implement preview content
 * Implement accessibility overlays
 * Add design system import from files
+* Select AA or AAA when creating a new design system
