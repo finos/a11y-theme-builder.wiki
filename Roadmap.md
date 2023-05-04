@@ -29,3 +29,4 @@ Description:
 * Implement accessibility overlays
 * Add design system import from files
 * Select AA or AAA when creating a new design system
+* Automate check-ins to prevent build breaks
