@@ -14,6 +14,6 @@ The project will use the following communication channels for discussions.
 
 Meetings will be held to discuss project status and to triage and review issues.
 
-Acacia: Once a week starting May 24, 2023.  Using Google Meet.
+Acacia: Once a week starting May 31, 2023.  Using Google Meet.
 
 Following milestones: twice a month?
