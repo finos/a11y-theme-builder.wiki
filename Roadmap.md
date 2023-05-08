@@ -4,7 +4,8 @@ The project roadmap is defined by the following milestones.  Milestone names are
 
 ### Alpha
 
-Due Date: 4/21/2023 - Complete
+Due Date: 4/21/2023 <br>
+Status: Complete
 
 Description:
 * Initial realization of the Theme Builder SDK and application
@@ -12,7 +13,8 @@ Description:
 
 ### Finos GAAD Hackathon
 
-Due Date: 5/18/2023
+Due Date: 5/18/2023 <br>
+Status: In Progress
 
 Description:
 * Address issues found during hackathon
@@ -20,7 +22,8 @@ Description:
 
 ### Acacia
 
-Due Date: 6/30/2023
+Due Date: 6/30/2023 <br>
+Status: Future
 
 Description:
 * Address issues found during hackathon
