@@ -7,7 +7,8 @@ The project will use the following communication channels for discussions.
   * Link: https://github.com/discoverfinancial/a11y-theme-builder/discussions
 * Slack
   * Used for questions to project maintainers or for private chat.
-  * Link: https://a11y-l464962.slack.com (request invite by emailing InnovationAccelerator@discover.com)
+  * Link: https://a11y-l464962.slack.com 
+      * (request invite by emailing InnovationAccelerator@discover.com)
 
 ## Meetings
 
