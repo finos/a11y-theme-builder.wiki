@@ -11,6 +11,8 @@ The project will use the following communication channels for discussions.
 
 ## Meetings
 
-Meetings will be held twice a month to discuss project status and to triage and review issues.
+Meetings will be held to discuss project status and to triage and review issues.
 
-Schedule: TBD 
+Acacia: Once a week starting May 24, 2023.  Using Google Meet.
+
+Following milestones: twice a month?
