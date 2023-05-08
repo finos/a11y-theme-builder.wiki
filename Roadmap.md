@@ -4,7 +4,7 @@ The project roadmap is defined by the following milestones.  Milestone names are
 
 ### Alpha
 
-Due Date: 4/21/2023
+Due Date: 4/21/2023 - Complete
 
 Description:
 * Initial realization of the Theme Builder SDK and application
