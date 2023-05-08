@@ -1,4 +1,4 @@
-The project roadmap is defined by the following milestones.  Milestone names are based upon trees.  
+The project roadmap is defined by the following milestones.  Milestone names are based upon [names of trees](https://en.wikipedia.org/wiki/List_of_individual_trees).  
 
 ## Milestones
 
