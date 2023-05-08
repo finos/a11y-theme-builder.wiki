@@ -1,4 +1,4 @@
-The project roadmap is defined by the following milestones.
+The project roadmap is defined by the following milestones.  Milestone names are based upon trees.  
 
 ## Milestones
 
