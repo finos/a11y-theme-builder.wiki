@@ -16,6 +16,6 @@ Meetings will be held to discuss project status and to triage and review issues.
 
 Request an invitation to the community meetings by emailing InnovationAccelerator@discover.com.  The meetings will use Google Meet.
 
-Acacia: Once a week starting May 31, 2023.  Using Google Meet.
+Acacia: Once a week starting May 31, 2023.
 
 Following milestones: twice a month?
