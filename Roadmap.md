@@ -14,7 +14,7 @@ Description:
 ### Finos GAAD Hackathon
 
 Due Date: 5/18/2023 <br>
-Status: In Progress
+Status: Complete
 
 Description:
 * Address issues found during hackathon
@@ -24,12 +24,19 @@ Description:
 ### Acacia
 
 Due Date: 6/30/2023 <br>
-Status: Future
+Status: In Progress
 
 Description:
 * Address issues found during hackathon
 * Assess and incorporate ideas as appropriate from hackathon
 * Implement preview content
+
+### Wonderboom
+
+Due Date: 8/30/2023 <br>
+Status: Future
+
+Description:
 * Implement accessibility overlays
 * Select AA or AAA when creating a new design system
 * Automate check-ins to prevent build breaks
