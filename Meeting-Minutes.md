@@ -14,3 +14,4 @@ Meetings are held to discuss project status and to triage and review issues.
 * [[Jul 26 2023]]
 * [[Aug 2 2023]]
 * [[Aug 9 2023]]
+* [[Aug 16 2023]]
