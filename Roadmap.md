@@ -33,13 +33,14 @@ Description:
 
 ### Wonderboom
 
-Due Date: 8/30/2023 <br>
+Due Date: 9/15/2023 <br>
 Status: Future
 
 Description:
 * Implement accessibility overlays
 * Select AA or AAA when creating a new design system
 * Automate check-ins to prevent build breaks
+* Publish Docker image to DockerHub
 
 ### Cypress
 
