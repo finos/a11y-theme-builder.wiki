@@ -10,7 +10,7 @@
   * [Markdown Tutorial][markdown-educ]
   * [GitHub Lab Basic Training][github-educ]
 * Notes
-  * [[Clair Scanning]]
+  * [[Container Scanning]]
 * Regulation Resources
   * [[WCAG Guideline Variables]]
 
