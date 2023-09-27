@@ -9,6 +9,8 @@
 * General Education
   * [Markdown Tutorial][markdown-educ]
   * [GitHub Lab Basic Training][github-educ]
+* Notes
+  * [[Clair Scanning]]
 * Regulation Resources
   * [[WCAG Guideline Variables]]
 
