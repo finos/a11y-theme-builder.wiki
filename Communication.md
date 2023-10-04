@@ -1,7 +1,10 @@
 ## Communication Channels
 
-The project will use the following communication channels for discussions.
+Our team follows GitHub's [recommendations for communicating on GitHub](https://docs.github.com/en/get-started/quickstart/communicating-on-github).  In an effort to collect related conversations in well-defined and searchable locations, we encourage that specific shortcomings or desired enhancements of Theme Builder be discussed in GitHub Issues and pull requests while wider-ranging topics should occur in GitHub Discussions.
 
+* Github Issues
+  * Used for questions and discussions of specific functionality and potential future enhancements related to Theme Builder design and implementation.
+  * Link: https://github.com/finos/a11y-theme-builder/issues
 * Github Discussions
   * Used for questions and discussions of interest to the broader community.
   * Link: https://github.com/discoverfinancial/a11y-theme-builder/discussions
