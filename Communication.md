@@ -10,23 +10,21 @@ Our team follows GitHub's [recommendations for communicating on GitHub](https://
   * Link: https://github.com/discoverfinancial/a11y-theme-builder/discussions
 * Slack
   * Used for questions to project maintainers or for private chat.
-  * Link: https://a11y-l464962.slack.com 
-      * (request invite to Slack by emailing InnovationAccelerator@discover.com)
+  * Invitation Link: https://join.slack.com/t/finos-lf/shared_invite/zt-24pxubwxi-vKczbM0pWYnltCRoOCDpFQ
+      * Please open an issue (outlined above) if you have issues joining Slack or the `#a11y-theme-builder` channel
 
 ## Meetings
 
 Meetings will be held to discuss project status and to triage and review issues.
 
-The meetings will use Google Meet:
+The meetings will use Zoom:
 
 
 * Accessibility Theme Builder Community Meeting
-* Wednesdays · 2:00 – 2:30pm ET
-* Video call link: https://meet.google.com/ern-dcdp-bjb
-* Or dial: ‪(US) +1 414-909-5874‬ PIN: ‪817 041 642‬#
-* More phone numbers: https://tel.meet/ern-dcdp-bjb?pin=5866345121121
-
-You can join the meetings using the link above, or you can request a calendar invitation by emailing InnovationAccelerator@discover.com.
+* Thursdays · 9:15 – 10:00am ET
+* Video call link: https://zoom.us/j/91013899295?pwd=Qnh5UVN1aUZ4ak9tODgvMVNLNUg5Zz09
+* Or dial: ‪(US Toll-free) +1 888 788 0099‬ Meeting ID: 910 1389 9295
+* More phone numbers: https://zoom.us/u/aci8X6mx6x
 
 **Acacia**: Once a week starting May 31, 2023.
 
