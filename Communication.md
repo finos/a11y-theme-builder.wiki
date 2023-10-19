@@ -23,8 +23,11 @@ The meetings will use Zoom:
 * Accessibility Theme Builder Community Meeting
 * Thursdays · 9:15 – 10:00am ET
 * Video call link: https://zoom.us/j/91013899295?pwd=Qnh5UVN1aUZ4ak9tODgvMVNLNUg5Zz09
-* Or dial: ‪(US Toll-free) +1 888 788 0099‬ Meeting ID: 910 1389 9295
+* Or dial: ‪(US Toll-free) +1 888 788 0099‬
+  * Meeting ID: 910 1389 9295
+  * Passcode: 123225
 * More phone numbers: https://zoom.us/u/aci8X6mx6x
+* FINOS calendar with dates of meetings and complete call in information: https://calendar.finos.org/
 
 **Acacia**: Once a week starting May 31, 2023.
 
