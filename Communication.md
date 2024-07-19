@@ -11,6 +11,7 @@ Our team follows GitHub's [recommendations for communicating on GitHub](https://
 * Slack
   * Used for questions to project maintainers or for private chat.
   * Invitation Link: https://join.slack.com/t/finos-lf/shared_invite/zt-24pxubwxi-vKczbM0pWYnltCRoOCDpFQ
+      * If your employer is not a member of FINOS or you'd like to join the project as an individual, please contact [help@finos.org](mailto:help@finos.org) and ask to join the A11y Theme Builder Slack channel.
       * Please open an issue (outlined above) if you have issues joining Slack or the `#a11y-theme-builder` channel
 
 ## Meetings
@@ -20,15 +21,14 @@ Meetings will be held to discuss project status and to triage and review issues.
 The meetings will use Zoom:
 
 
-* Accessibility Theme Builder Community Meeting
-* Thursdays · 9:15 – 10:00am ET
-* Video call link: https://zoom.us/j/91013899295?pwd=Qnh5UVN1aUZ4ak9tODgvMVNLNUg5Zz09
-* Or dial: ‪(US Toll-free) +1 888 788 0099‬
-  * Meeting ID: 910 1389 9295
-  * Passcode: 123225
-* More phone numbers: https://zoom.us/u/aci8X6mx6x
-* FINOS calendar with dates of meetings and complete call in information: https://calendar.finos.org/
-
-**Acacia**: Once a week starting May 31, 2023.
+* Accessibility Theme Builder Weekly Meeting
+    * Weekly meeting covering project discussions, working group updates, issue resolution progress and all news about Theme Builder!
+    * Thursdays · 9:15 – 10:00am ET
+    * Please see the FINOS Calendar for call-in information
+* Accessibility Theme Builder Community Working Group Meeting
+    * Bi-weekly meeting focusing on building the Theme Builder community 
+    * Every-other Wednesday · 11:00 – 11:45am ET
+    * Please see the FINOS Calendar for call-in information
+* The FINOS calendar will always have the latest meeting date and complete call-in information: https://calendar.finos.org/
 
 **Following milestones**: TBD
