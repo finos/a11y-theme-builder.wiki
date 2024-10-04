@@ -23,3 +23,5 @@ Meetings are held to discuss project status and to triage and review issues.
 * [[Sep 27 2023]]
 * [[Oct 4 2023]]
 * [[Oct 11 2023]]
+
+The minutes for all meetings after 2023-10-11 can be found in GitHub: https://github.com/finos/a11y-theme-builder/issues?q=is%3Aissue+label%3Ameeting
